@@ -1,45 +1,60 @@
-# CleanSight — Data Cleaning & Visualization Studio
+# CleanSight — Data Cleaning & Visualization
 
-A browser-based data cleaning and exploratory analysis tool for the **Data Cleaning & Visualization Project**.
+CleanSight is an original, standalone browser application for exploring and cleaning tabular CSV datasets. The app is implemented in plain HTML, CSS, and JavaScript. It does not import another application or require a third-party charting or CSV library.
 
 ## Features
 
-- Upload CSV files or load an interactive sample dataset.
-- Preview rows and inspect dataset dimensions.
-- Detect missing values, duplicate rows, empty columns, and surrounding whitespace.
-- Handle missing values by dropping rows or filling with mean, median, zero, mode, or a custom value.
-- Remove duplicate rows, trim whitespace, normalize text case, and convert columns to numbers.
-- Profile column types, completeness, and distinct-value counts.
-- Create interactive bar, line, pie, scatter, and histogram charts.
-- Explore descriptive statistics including count, mean, median, minimum, maximum, and range.
-- Export the cleaned dataset to CSV and restore the original in-memory dataset.
-- Responsive interface for desktop and mobile.
+- Import CSV files by file picker or drag and drop.
+- Load a built-in sample dataset with missing values and duplicate rows.
+- Preview and search rows; sort columns by clicking their headers.
+- Report missing cells, exact duplicate rows, empty columns, whitespace issues, and potentially non-numeric values.
+- Handle missing values using mean, median, zero, most-common value, a custom replacement, or row removal.
+- Remove duplicates, trim whitespace, normalize text case, and convert selected columns to numbers.
+- Undo recent transformations or restore the originally imported dataset.
+- Inspect column type, completeness, and distinct-value count.
+- Create bar, line, pie, scatter, and histogram charts using a custom canvas renderer.
+- Review count, mean, median, minimum, maximum, and standard deviation.
+- Flag potential numeric outliers using the 1.5 × IQR rule.
+- Export the cleaned data to CSV.
+- Responsive dashboard for desktop and mobile.
 
 ## Run locally
 
-Open `index.html` in a modern browser. Papa Parse and Chart.js are loaded from public CDNs, so an internet connection is needed for those libraries.
+Open `index.html` in any modern browser. No build step, package installation, API key, or external JavaScript dependency is required.
 
 ## Publish with GitHub Pages
 
-1. Open **Settings → Pages** in this repository.
+1. Open **Settings → Pages** for this repository.
 2. Select **GitHub Actions** as the build and deployment source.
-3. Open the **Actions** tab and wait for the “Deploy CleanSight to GitHub Pages” workflow to finish.
-4. Use the deployed URL shown in the workflow run.
+3. Open **Actions** and confirm the deployment workflow succeeds.
+4. Use the published URL shown by GitHub Pages.
 
-## Project methodology
+## Methodology
 
-1. **Inspect:** review dataset dimensions, inferred types, completeness, duplicates, and whitespace.
-2. **Clean:** apply explicit transformations and review the updated preview and quality scan.
-3. **Explore:** visualize column relationships and inspect descriptive statistics.
-4. **Export:** download the cleaned dataset as a new CSV file.
+1. **Inspect:** measure dataset dimensions and assess types, missing data, duplicates, and whitespace.
+2. **Clean:** apply explicitly selected transformations, then inspect the refreshed quality report.
+3. **Explore:** visualize values and use descriptive statistics to summarize numeric columns.
+4. **Export:** download a separate CSV containing the cleaned result.
 
-## Data privacy and limitations
+## Privacy and limitations
 
-CSV parsing and cleaning run locally in the browser; dataset contents are not sent to an application backend. The external JavaScript libraries are loaded from CDNs. Type detection is heuristic, and automated cleaning does not replace domain-specific validation.
+The browser reads and processes the CSV locally; the application does not send dataset contents to an application backend. Numeric type detection uses a simple heuristic, and potential outliers are flagged rather than automatically removed. Validate cleaning decisions against the dataset's context.
 
 ## Technology
 
-- HTML, CSS, and JavaScript
-- [Papa Parse](https://www.papaparse.com/) for CSV parsing and export
-- [Chart.js](https://www.chartjs.org/) for interactive visualizations
-- GitHub Pages and GitHub Actions for hosting
+- HTML
+- CSS
+- JavaScript
+- Native Canvas API for charts
+- Native browser File, Blob, and URL APIs for CSV import/export
+
+## Repository layout
+
+```text
+.
+├── index.html
+├── README.md
+└── .github/
+    └── workflows/
+        └── deploy-pages.yml
+```
