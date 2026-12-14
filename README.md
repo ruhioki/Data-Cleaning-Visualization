@@ -6,6 +6,10 @@
 
 Import CSV files, diagnose data quality, apply cleaning operations, explore patterns, and export a cleaned dataset — directly in your browser.
 
+> 🧹 **[🚀 LAUNCH THE LIVE CLEANSIGHT APPLICATION → https://ruhioki.github.io/Data-Cleaning-Visualization/](https://ruhioki.github.io/Data-Cleaning-Visualization/)**
+>
+> 🔗 **[View repository source code](https://github.com/ruhioki/Data-Cleaning-Visualization)**
+
 [**Open the repository**](https://github.com/ruhioki/Data-Cleaning-Visualization) · [**View the application source**](index.html) · [**Deployment workflow**](.github/workflows/deploy-pages.yml)
 
 </div>
