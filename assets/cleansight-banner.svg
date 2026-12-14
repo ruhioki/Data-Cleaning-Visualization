@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">CleanSight — Data Cleaning and Visualization</title>
+  <desc id="desc">An animated dark blue and violet banner with flowing data points and a simple chart motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset=".55" stop-color="#111b35"/>
+      <stop offset="1" stop-color="#17112e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#5865f2" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#5865f2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#9bbcff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="930" cy="155" r="260" fill="url(#glow)">
+    <animate attributeName="cx" values="900;980;900" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="150;190;150" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".38">
+    <path d="M700 280 C780 220 810 240 880 170 S1010 130 1140 65">
+      <animate attributeName="stroke-dasharray" values="2 12;18 10;2 12" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M690 310 C790 275 820 300 910 230 S1040 205 1170 135" opacity=".6">
+      <animate attributeName="stroke-dashoffset" values="0;-120;0" dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g transform="translate(790 72)">
+    <rect x="0" y="0" width="330" height="218" rx="18" fill="#0b1224" fill-opacity=".78" stroke="#83aaff" stroke-opacity=".25"/>
+    <path d="M28 174H302M28 132H302M28 90H302M28 48H302" stroke="#8da8dc" stroke-opacity=".13"/>
+    <path d="M34 168 L82 142 L124 151 L174 93 L222 111 L286 47" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="360" stroke-dashoffset="360">
+      <animate attributeName="stroke-dashoffset" values="360;0;0" keyTimes="0;.65;1" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <g fill="#58a6ff">
+      <circle cx="82" cy="142" r="5"><animate attributeName="r" values="4;7;4" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="174" cy="93" r="5"><animate attributeName="r" values="4;7;4" dur="2.6s" begin=".5s" repeatCount="indefinite"/></circle>
+      <circle cx="286" cy="47" r="5"><animate attributeName="r" values="4;7;4" dur="2.6s" begin="1s" repeatCount="indefinite"/></circle>
+    </g>
+    <g fill="#9bbcff" opacity=".65">
+      <rect x="32" y="190" width="18" height="12" rx="3"/>
+      <rect x="59" y="179" width="18" height="23" rx="3"/>
+      <rect x="86" y="166" width="18" height="36" rx="3"/>
+      <rect x="113" y="184" width="18" height="18" rx="3"/>
+      <rect x="140" y="153" width="18" height="49" rx="3"/>
+      <rect x="167" y="171" width="18" height="31" rx="3"/>
+      <rect x="194" y="142" width="18" height="60" rx="3"/>
+      <rect x="221" y="159" width="18" height="43" rx="3"/>
+      <rect x="248" y="126" width="18" height="76" rx="3"/>
+      <rect x="275" y="146" width="18" height="56" rx="3"/>
+    </g>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="70" y="83" fill="#8fbaff" font-size="15" font-weight="700" letter-spacing="4">DATA WORKSPACE</text>
+    <text x="66" y="151" fill="#f4f7ff" font-size="56" font-weight="800" letter-spacing="-1.5">CleanSight</text>
+    <rect x="70" y="174" width="82" height="4" rx="2" fill="url(#accent)"/>
+    <text x="70" y="215" fill="#c4cee4" font-size="23" font-weight="500">Data Cleaning &amp; Visualization</text>
+    <text x="70" y="253" fill="#8fa1c3" font-size="16">Inspect. Clean. Explore. Export.</text>
+  </g>
+  <g fill="#9fc3ff">
+    <circle cx="690" cy="62" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="740" cy="115" r="2"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="752" cy="300" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1145" cy="300" r="2"><animate attributeName="opacity" values="1;.2;1" dur="3.5s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
